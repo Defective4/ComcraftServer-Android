@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/ComcraftServer-Android).  
+This repo will be removed from GitHub soon.  
 # Comcraft Mod Loader Server for Android
 ---
 
